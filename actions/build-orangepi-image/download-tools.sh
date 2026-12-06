@@ -6,6 +6,7 @@ webseed() {
   local urls=()
   local MIRRORS=(
     "http://www.iplaystore.cn/upload/_toolchain"
+    "https://mirrors.tuna.tsinghua.edu.cn/armbian-releases/_toolchain"
 #    "https://os.mainsail.xyz/_toolchain"
 #    "https://dl.armbian.com/_toolchain"
   )
@@ -13,6 +14,7 @@ webseed() {
   if [[ "${path}" =~ ^/ky ]]; then
     MIRRORS=(
         "http://www.iplaystore.cn/upload/_toolchain"
+        "https://mirrors.bfsu.edu.cn/armbian-releases/_toolchain"
 #        "https://os.mainsail.xyz/_toolchain"
     )
   fi
