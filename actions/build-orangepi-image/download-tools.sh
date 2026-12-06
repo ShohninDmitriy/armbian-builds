@@ -8,7 +8,7 @@ webseed() {
     "http://www.iplaystore.cn/upload/_toolchain"
     "https://mirrors.tuna.tsinghua.edu.cn/armbian-releases/_toolchain"
 #    "https://os.mainsail.xyz/_toolchain"
-#    "https://dl.armbian.com/_toolchain"
+    "https://stpete-mirror.armbian.com/?dir=dl/_toolchain"
   )
 
   if [[ "${path}" =~ ^/ky ]]; then
