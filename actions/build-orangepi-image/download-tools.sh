@@ -5,9 +5,9 @@ webseed() {
   local path=$1
   local urls=()
   local MIRRORS=(
-    "http://www.iplaystore.cn/upload/_toolchain"
     "https://mirrors.tuna.tsinghua.edu.cn/armbian-releases/_toolchain"
-#    "https://os.mainsail.xyz/_toolchain"
+    "http://www.iplaystore.cn/upload/_toolchain"
+    #    "https://os.mainsail.xyz/_toolchain"
     "https://stpete-mirror.armbian.com/?dir=dl/_toolchain"
   )
 
