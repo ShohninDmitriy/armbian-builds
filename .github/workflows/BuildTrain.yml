@@ -23,7 +23,7 @@ concurrency:
 jobs:
   setup:
     name: Create Matrix
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -62,7 +62,7 @@ jobs:
 
   release:
     name: Create Release
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     outputs:
       id: ${{ steps.release.outputs.id }}
       tag_name: ${{ steps.time.outputs.time }}
@@ -115,7 +115,7 @@ jobs:
   build-armbian:
     name: Armbian
     needs: [setup, release]
-    runs-on: ubuntu-26.04-arm
+    runs-on: ubuntu-24.04-arm
     strategy:
       fail-fast: false
       matrix:
@@ -256,7 +256,7 @@ jobs:
       needs.release.result == 'success' &&
       needs.build-armbian.result == 'success' &&
       (needs.build-orangepi.result == 'success' || needs.build-orangepi.result == 'skipped')
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     steps:
       - name: Publish Release
         uses: eregon/publish-release@v1
@@ -269,7 +269,7 @@ jobs:
     name: Cleanup BuildTrain
     needs: [release, build-armbian, build-orangepi]
     if: ${{ always() }}
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-24.04
     steps:
       - name: Delete drafts
         uses: hugo19941994/delete-draft-releases@v3.0.0
