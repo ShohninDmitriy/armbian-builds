@@ -10,11 +10,11 @@ runs:
   using: 'composite'
   steps:
     - name: Free GitHub Runner
-      if: runner.arch != 'amd64'
+      if: runner.arch != 'ARM64'
       uses: descriptinc/free-disk-space@main
       with:
-        android: false
-        dotnet: false
+        android: true
+        dotnet: true
         haskell: true
         large-packages: true
         docker-images: true
