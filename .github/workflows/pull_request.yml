@@ -91,7 +91,7 @@ jobs:
   build-armbian:
     name: Armbian
     needs: [ setup ]
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
@@ -179,7 +179,7 @@ jobs:
     name: OPI
     needs: [ setup ]
     if: ${{ needs.setup.outputs.configfiles-orangepi != '[]' && needs.setup.outputs.configfiles-orangepi != '' }}
-    runs-on: ubuntu-24.04-arm
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
